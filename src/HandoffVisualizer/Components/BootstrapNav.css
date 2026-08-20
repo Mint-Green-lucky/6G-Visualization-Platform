@@ -1,0 +1,16 @@
+.navbarlinks {
+    margin-left: 30px;
+    margin-right: 30px;
+    font-weight: 400;
+    color:#030708;
+}
+
+.navbrand {
+    font-weight: 600;
+    color:#030708;
+}
+
+.bg-black {
+    background-color: #000000;  /* Set background to pure black */
+}
+

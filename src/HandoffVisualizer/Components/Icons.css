@@ -1,0 +1,58 @@
+.icons-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vw;
+}
+
+.icon-row {
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+    width: 100%;
+}
+
+.snr {
+    background-color: rgb(255, 180, 191);
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.legend {
+    font-size: 1.05vw;
+}
+
+.bs {
+    background-image: url(../img/bs.svg);
+    background-color: #fff394;
+    background-size: cover;
+}
+
+.first {
+    width: 1.85vw;
+    height: 1.85vw;
+}
+
+.second {
+    margin-left: 1.5vw;
+}
+
+/*.third {*/
+/*    font-weight: bold;*/
+/*    font-size: 0.8vw;*/
+/*    text-align: center;*/
+/*}*/
+
+.path {
+    background-color: #e6e2ff;
+}
+
+.block {
+    background-color: #9ff7ff;
+}

@@ -1,0 +1,66 @@
+/* Data.css */
+.datacontainer {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #000000; /* Add black border */
+  border-radius: 8px; /* Rounded corners */
+  background-color: rgba(255, 255, 255, 0); /* Transparent background */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow effect */
+  gap: 15px; /* Ensure sufficient spacing between charts */
+  padding: 10px; /* Inner padding of the container */
+  max-height: 650px;
+  margin-top: 50px;
+}
+
+.plotlycontainer {
+  border: 1px solid #ccc; /* Add gray border */
+  border-radius: 8px; /* Rounded corners */
+  background-color: #ffffff; /* White background */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow effect */
+  padding: 10px; /* Inner padding */
+  min-height: 60px; /* Minimum height to prevent charts from being too small */
+  width: 100%; /* Make it take up the full width of the parent container */
+  height: auto; /* Automatically adjust height */
+}
+
+.plotlycontainer .Plot {
+    width: 100%;
+    height: 100%;
+    margin: 0; /* Remove outer margin */
+    padding: 0; /* Remove inner padding */
+}
+
+/* Node.css */
+/*.node {*/
+/*    width: 25px;*/
+/*    height: 25px;*/
+/*    !* Existing styles *!*/
+/*}*/
+
+/* Other styles remain unchanged */
+/*.data {*/
+/*    padding: 5px 10px;*/
+/*    font-size: 2.4vw;*/
+/*    border-radius: 25%;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.word {*/
+/*    color: #ffffff;*/
+/*    font-size: 1vw;*/
+/*}*/
+
+/*.SNR {*/
+/*    color: #9cffe4;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*.TransmissionRate {*/
+/*    color: #a6fffa;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*.loss {*/
+/*    color: #fff3b1;*/
+/*    font-weight: bold;*/
+/*}*/
